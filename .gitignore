@@ -1,0 +1,21 @@
+.DS_Store
+node_modules/
+coverage/
+*.log
+tape-studio-history*.json
+
+# Local credentials, settings, generated output, and editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.codex/
+.agents/
+.aws/
+.vscode/
+.idea/
+output/
+outputs/
